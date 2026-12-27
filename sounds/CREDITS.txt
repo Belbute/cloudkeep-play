@@ -1,0 +1,20 @@
+Sounds. Every source is CC0 1.0 (public domain): https://creativecommons.org/publicdomain/zero/1.0/
+Credit is not required; the sources are listed so they can be found again. All were trimmed and levelled.
+
+dice.mp3: "Dice (3) slam on felt" by 2BACH https://freesound.org/s/185977/ and "Dice Clacking Together and Rolling into a Soft Tray" by WallyDM https://freesound.org/s/815672/
+card.mp3: "Casino Audio" by Kenney https://kenney.nl/assets/casino-audio
+win.mp3: "Success Fanfare Trumpets" by FunWithSound https://freesound.org/s/456966/
+bridge.mp3, village.mp3: "hammering or knocking sound" by deraj https://freesound.org/s/202231/
+castle.mp3: the same, with "Dropping Rocks" by iwanPlays https://freesound.org/s/567250/
+fallen.mp3: "Stones Falling" by iwanPlays https://freesound.org/s/567251/
+goods.mp3: "Pouch ofGold Coins Place Down on Wood" by The_Frisbee_of_Peace https://freesound.org/s/575583/
+clover.mp3: "ding" by Dr. Macak https://freesound.org/s/434627/
+star.mp3: "achievement-sparkle" by SkySpeira https://freesound.org/s/715067/
+knight.mp3: "Unsheathed blade" by deleted_user_2906614 https://freesound.org/s/320521/
+fight.mp3: "Sword clash 1" by spycrah https://freesound.org/s/471095/
+raid.mp3: "war horn" by adharca https://freesound.org/s/539956/
+dragon.mp3: "Dragon Roar" by qubodup https://freesound.org/s/442964/
+serpent.mp3: "Snake hissing.mp3" by schreibsel https://freesound.org/s/540162/
+airship.mp3: "light slow swoosh" by Mikes-MultiMedia https://freesound.org/s/349698/
+turn.mp3: "Small Bell #2" by steffcaffrey https://freesound.org/s/452379/
+discover.mp3: "whoosh_short_mid.wav" by DJT4NN3R https://freesound.org/s/449996/ and "Shine Chime" by Qvantor https://freesound.org/s/879797/
